@@ -216,26 +216,26 @@
       })();
 
      return e('div', { className: 'space-y-4 max-w-4xl mx-auto' },
-        // Header Row with larger turkey ladybug
+        // Christmas Header Row
         e('div', { className: 'flex items-center justify-between mb-6 mt-2 px-2' },
-          // Left Side: Logo & Cornucopia
+          // Left Side: Logo & Santa Ladybug
           e('div', { className: 'flex items-center gap-3' },
             e('img', { src: 'GardensAliveLogo.png', alt: 'Gardens Alive', className: 'h-20 w-auto mix-blend-multiply' }),
-            e('img', { src: 'cornecopea-removebg.png?v=2', alt: 'Cornucopia', className: 'h-24 w-auto drop-shadow-md' })
+            e('img', { src: 'santa-ladybug.png', alt: 'Santa Ladybug', className: 'h-24 md:h-28 w-auto mix-blend-multiply' })
           ),
           
           // Center: Title (forced to stay on one single line)
           e('h1', { className: 'text-3xl md:text-5xl font-bold text-green-700 text-center whitespace-nowrap' }, 'Spray Time!'),
 
-          // Right Side: Larger Turkey Ladybug & Print Controls
+          // Right Side: Christmas Tree & Print Controls
           e('div', { className: 'flex items-center gap-4' },
-            e('img', { src: 'lady turkey bg removed.png?v=2', alt: 'Turkey Ladybug', className: 'h-36 md:h-40 w-auto drop-shadow-lg' }),
+            e('img', { src: 'christmas-tree.png', alt: 'Christmas Tree', className: 'h-28 md:h-32 w-auto mix-blend-multiply' }),
             e('div', { className: 'flex flex-col items-end gap-1 no-print' },
               !error ? e('div', { className: 'text-xs text-gray-500 font-medium whitespace-nowrap' }, 
                 chemicalOptions.length > 0 ? `(${chemicalOptions.length} chemicals loaded)` : ''
               ) : null,
               e('button', { 
-                className: 'bg-blue-500 hover:bg-blue-600 text-white px-4 py-1.5 rounded shadow transition-colors whitespace-nowrap', 
+                className: 'bg-red-600 hover:bg-red-700 text-white px-4 py-1.5 rounded shadow transition-colors whitespace-nowrap', 
                 onClick: () => window.print() 
               }, 'Print / Save PDF')
             )
